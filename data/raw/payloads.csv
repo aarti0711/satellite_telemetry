@@ -1,0 +1,11 @@
+payload_id,satellite_id,payload_name,payload_type,application
+CH3-P01,CH3-LM,ChaSTE,Thermal Probe,Lunar Surface Temperature
+CH3-P02,CH3-LM,ILSA,Seismometer,Lunar Seismic Activity
+CH3-P03,CH3-LM,RAMBHA-LP,Langmuir Probe,Lunar Plasma Environment
+CH3-P04,CH3-RV,APXS,X-ray Spectrometer,Elemental Composition
+CH3-P05,CH3-RV,LIBS,Spectrometer,Elemental Composition
+ADL1-P01,ADL1,VELC,Coronagraph,Solar Corona Observation
+ADL1-P02,ADL1,SUIT,Solar Imager,Solar Ultraviolet Imaging
+ADL1-P03,ADL1,SoLEXS,X-ray Spectrometer,Solar X-ray Observation
+ADL1-P04,ADL1,ASPEX,Particle Analyzer,Solar Wind Analysis
+ASTRO-P01,ASTROSAT,UVIT,Ultraviolet Telescope,Ultraviolet Astronomy

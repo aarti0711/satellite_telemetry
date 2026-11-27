@@ -1,0 +1,9 @@
+satellite_id,parameter,average_usage
+ADL1,cpu_usage,52.24256944444445
+ADL1,memory_usage,50.46427083333333
+ASTROSAT,cpu_usage,50.774375
+ASTROSAT,memory_usage,52.381215277777784
+CH3-LM,cpu_usage,54.1246875
+CH3-LM,memory_usage,52.334131944444444
+CH3-RV,cpu_usage,52.137708333333336
+CH3-RV,memory_usage,51.11569444444444

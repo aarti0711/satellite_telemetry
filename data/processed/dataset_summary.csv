@@ -1,0 +1,7 @@
+Metric,Value
+total_satellites,4
+total_payloads,10
+total_telemetry_records,11520
+normal_records,7476
+warning_records,3818
+critical_records,226

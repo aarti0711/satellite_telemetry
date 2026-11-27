@@ -1,0 +1,5 @@
+satellite_id,satellite_name,mission,agency,satellite_type
+CH3-LM,Chandrayaan-3 Vikram Lander,Chandrayaan-3,ISRO,Lunar Lander
+CH3-RV,Chandrayaan-3 Pragyan Rover,Chandrayaan-3,ISRO,Lunar Rover
+ADL1,Aditya-L1,Aditya-L1,ISRO,Solar Observatory
+ASTROSAT,AstroSat,AstroSat,ISRO,Space Observatory

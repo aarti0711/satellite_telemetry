@@ -21,3 +21,45 @@ Monitor communication signal strength.
 Visualize telemetry data through interactive charts.
 
 Export telemetry reports as CSV files.
+
+.
+
+🛰️ Satellites Covered
+
+Satellite
+
+Identifier
+
+Chandrayaan-3 Vikram Lander
+
+CH3-LM
+
+Chandrayaan-3 Pragyan Rover
+
+CH3-RV
+
+Aditya-L1
+
+ADL1
+
+AstroSat
+
+ASTROSAT
+
+These identifiers are used as simulation entities.
+
+🛠️ Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+Streamlit
+
+Plotly
+
+Matplotlib
+
+CSV
